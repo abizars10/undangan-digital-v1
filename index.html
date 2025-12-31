@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WEDDING INVITATION</title>
+
+    <link rel="icon" href="assets/img/logo.png" type="image/png" />
+    <link rel="icon" href="data:," />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link href="https://cdn.boxicons.com/3.0.4/fonts/basic/boxicons.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <!-- Audio -->
+    <audio id="bg-music" loop>
+      <source src="assets/audio/Barasuara - Terbuang Dalam Waktu (Official Lyric Video).mp3" type="audio/mpeg" />
+    </audio>
+
+    <!-- Opening -->
+    <section class="opening" id="openingPage">
+      <div class="container">
+        <h1>The Wedding Of</h1>
+        <p>
+          <strong>Fulan & Fulanah</strong>
+        </p>
+        <p class="date">Sabtu, 01 Juni 2026</p>
+        <p>Kepada Bpk/Ibu/Saudara/i</p>
+        <p id="guestName"></p>
+        <p class="text">Tanpa Mengurangi Rasa Hormat, Kami Mengunadang Anda Untuk Menghadiri Acara Pernikahan Kami.</p>
+
+        <button type="button" class="openInvitationBtn" id="open-btn">
+          <span class="bxr bx-envelope-open" aria-hidden="true"></span>
+          Buka Undangan
+        </button>
+        <p class="text">Mohon maaf apabila ada kesalahan penulisan nama, gelar dan alamat</p>
+      </div>
+    </section>
+
+    <!-- Button Audio -->
+    <button
+      id="music-control"
+      class="fixed bottom-5 right-5 z-99 hidden w-12 h-12 bg-white/70 backdrop-blur-md border border-gray-200 rounded-full flex items-center justify-center shadow-lg transition-transform active:scale-90 cursor-pointer"
+    >
+      <svg id="icon-music" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6 text-gray-700">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 0 1 0 12.728M16.463 8.287a6 6 0 0 1 0 7.426M12 18.75V5.25" />
+      </svg>
+    </button>
+
+    <!-- Main  -->
+    <section class="main hidden" id="mainPage">
+      <!-- Navbar -->
+      <section class="navbar fixed bottom-0 left-0 right-0 z-50 flex justify-center px-4 h-32 items-center">
+        <div class="nav bg-white text-black w-full max-w-lg py-3 px-6 rounded-xl flex justify-around items-center shadow-lg shadow-black/40 h-24">
+          <a href="#homePage" class="hover:scale-110 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path d="M11.47 3.841a.75.75 0 0 1 1.06 0l8.69 8.69a.75.75 0 1 0 1.06-1.061l-8.689-8.69a2.25 2.25 0 0 0-3.182 0l-8.69 8.69a.75.75 0 1 0 1.061 1.06l8.69-8.689Z" />
+              <path
+                d="m12 5.432 8.159 8.159c.03.03.06.058.091.086v6.198c0 1.035-.84 1.875-1.875 1.875H15a.75.75 0 0 1-.75-.75v-4.5a.75.75 0 0 0-.75-.75h-3a.75.75 0 0 0-.75.75V21a.75.75 0 0 1-.75.75H5.625a1.875 1.875 0 0 1-1.875-1.875v-6.198a2.29 2.29 0 0 0 .091-.086L12 5.432Z"
+              />
+            </svg>
+            Home
+          </a>
+
+          <a href="#couplePage" class="hover:scale-110 transition"
+            ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path
+                d="m11.645 20.91-.007-.003-.022-.012a15.247 15.247 0 0 1-.383-.218 25.18 25.18 0 0 1-4.244-3.17C4.688 15.36 2.25 12.174 2.25 8.25 2.25 5.322 4.714 3 7.688 3A5.5 5.5 0 0 1 12 5.052 5.5 5.5 0 0 1 16.313 3c2.973 0 5.437 2.322 5.437 5.25 0 3.925-2.438 7.111-4.739 9.256a25.175 25.175 0 0 1-4.244 3.17 15.247 15.247 0 0 1-.383.219l-.022.012-.007.004-.003.001a.752.752 0 0 1-.704 0l-.003-.001Z"
+              />
+            </svg>
+            Couple
+          </a>
+
+          <a href="#galleryPage" class="hover:scale-110 transition"
+            ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path
+                fill-rule="evenodd"
+                d="M1.5 6a2.25 2.25 0 0 1 2.25-2.25h16.5A2.25 2.25 0 0 1 22.5 6v12a2.25 2.25 0 0 1-2.25 2.25H3.75A2.25 2.25 0 0 1 1.5 18V6ZM3 16.06V18c0 .414.336.75.75.75h16.5A.75.75 0 0 0 21 18v-1.94l-2.69-2.689a1.5 1.5 0 0 0-2.12 0l-.88.879.97.97a.75.75 0 1 1-1.06 1.06l-5.16-5.159a1.5 1.5 0 0 0-2.12 0L3 16.061Zm10.125-7.81a1.125 1.125 0 1 1 2.25 0 1.125 1.125 0 0 1-2.25 0Z"
+                clip-rule="evenodd"
+              />
+            </svg>
+            Gallery</a
+          >
+
+          <a href="#eventPage" class="hover:scale-110 transition"
+            ><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path
+                d="M12.75 12.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM7.5 15.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM8.25 17.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM9.75 15.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM10.5 17.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM12 15.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM12.75 17.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM14.25 15.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM15 17.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM16.5 15.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5ZM15 12.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0ZM16.5 13.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Z"
+              />
+              <path
+                fill-rule="evenodd"
+                d="M6.75 2.25A.75.75 0 0 1 7.5 3v1.5h9V3A.75.75 0 0 1 18 3v1.5h.75a3 3 0 0 1 3 3v11.25a3 3 0 0 1-3 3H5.25a3 3 0 0 1-3-3V7.5a3 3 0 0 1 3-3H6V3a.75.75 0 0 1 .75-.75Zm13.5 9a1.5 1.5 0 0 0-1.5-1.5H5.25a1.5 1.5 0 0 0-1.5 1.5v7.5a1.5 1.5 0 0 0 1.5 1.5h13.5a1.5 1.5 0 0 0 1.5-1.5v-7.5Z"
+                clip-rule="evenodd"
+              />
+            </svg>
+            Events</a
+          >
+
+          <a href="#whisesPage" class="hover:scale-110 transition">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+              <path
+                fill-rule="evenodd"
+                d="M4.848 2.771A49.144 49.144 0 0 1 12 2.25c2.43 0 4.817.178 7.152.52 1.978.292 3.348 2.024 3.348 3.97v6.02c0 1.946-1.37 3.678-3.348 3.97a48.901 48.901 0 0 1-3.476.383.39.39 0 0 0-.297.17l-2.755 4.133a.75.75 0 0 1-1.248 0l-2.755-4.133a.39.39 0 0 0-.297-.17 48.9 48.9 0 0 1-3.476-.384c-1.978-.29-3.348-2.024-3.348-3.97V6.741c0-1.946 1.37-3.68 3.348-3.97ZM6.75 8.25a.75.75 0 0 1 .75-.75h9a.75.75 0 0 1 0 1.5h-9a.75.75 0 0 1-.75-.75Zm.75 2.25a.75.75 0 0 0 0 1.5H12a.75.75 0 0 0 0-1.5H7.5Z"
+                clip-rule="evenodd"
+              />
+            </svg>
+            Whises
+          </a>
+        </div>
+      </section>
+
+      <!-- Home -->
+      <section class="home" id="homePage">
+        <p>We Invited You To Celebrate Our Wedding</p>
+        <p>
+          <strong>Fulan & Fulanah</strong>
+        </p>
+        <p class="date">Sabtu, 01 Juni 2026</p>
+      </section>
+
+      <!-- Couple -->
+      <section class="couple hidden" id="couplePage">
+        <div class="containerCouple">
+          <h2 class="font-bold">Assalamualaikum Wr Wb</h2>
+          <p class="text-lg max-w-6xl">Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak / Ibu / Saudara(i) dalam rangkaian acara resepsi pernikahan putra-putri kami :</p>
+
+          <div class="couple-profiles">
+            <div class="profile-card">
+              <img src="assets/img/bride.jpg" alt="Foto Fulanah" />
+
+              <h3 class="font-bold">Fulan</h3>
+              <p class="font-bold">Putra Pertama</p>
+              <p>Bapak A. Suhardi & Ibu B. Lestari</p>
+            </div>
+
+            <div class="profile-card">
+              <img src="assets/img/groom.jpg" alt="Foto Fulan" />
+
+              <h3 class="font-bold">Fulanah</h3>
+              <p class="font-bold">Putri Pertama</p>
+              <p>Putra dari Bapak C. Wijaya & Ibu D. Nuraini</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery -->
+      <section class="gallery" id="galleryPage">
+        <div class="container">
+          <h2 class="font-bold">Our Wedding Gallery</h2>
+          <div class="gallery-grid" id="galleryGrid">
+            <!-- Gambar akan dimuat di sini melalui JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Parallax Section -->
+      <div class="parallax-section">
+        <div class="content">
+          <h2>
+            "Dan Diantara tanda-tanda kekuasaan-Nya diciptakan-Nya untukmu pasangan hidup dari jenismu sendiri supaya kamu dapat ketenangn hati dan dijadikannya kasih sayang diantara kamu. Sesungguhnya yang demikian menjadi tanda-tanda
+            kebesaran-Nya bagi orang-orang yang berpikir."
+          </h2>
+          <h1>~ Q.S. Ar-Rum: 21 ~</h1>
+        </div>
+      </div>
+
+      <!-- Event -->
+      <section class="event" id="eventPage">
+        <div class="containerEvent">
+          <div class="heading-event">
+            <h2 class="font-bold">
+              Our <span class="text">Special</span>
+              <br />
+              <span class="text">Wedding</span> Event
+            </h2>
+          </div>
+          <!-- Countdown -->
+          <section class="countdown-section">
+            <div class="countdown-timer" id="countdownTimer">
+              <div class="time-block">
+                <span id="days">00</span>
+                <small>Hari</small>
+              </div>
+              <div class="separator">:</div>
+              <div class="time-block">
+                <span id="hours">00</span>
+                <small>Jam</small>
+              </div>
+              <div class="separator">:</div>
+              <div class="time-block">
+                <span id="minutes">00</span>
+                <small>Menit</small>
+              </div>
+              <div class="separator">:</div>
+              <div class="time-block">
+                <span id="seconds">00</span>
+                <small>Detik</small>
+              </div>
+            </div>
+          </section>
+          <!-- Event Details -->
+          <div class="event-details">
+            <div class="event-card">
+              <div class="event-header flex flex-col justify-center items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                  <path d="M11.584 2.376a.75.75 0 0 1 .832 0l9 6a.75.75 0 1 1-.832 1.248L12 3.901 3.416 9.624a.75.75 0 0 1-.832-1.248l9-6Z" />
+                  <path
+                    fill-rule="evenodd"
+                    d="M20.25 10.332v9.918H21a.75.75 0 0 1 0 1.5H3a.75.75 0 0 1 0-1.5h.75v-9.918a.75.75 0 0 1 .634-.74A49.109 49.109 0 0 1 12 9c2.59 0 5.134.202 7.616.592a.75.75 0 0 1 .634.74Zm-7.5 2.418a.75.75 0 0 0-1.5 0v6.75a.75.75 0 0 0 1.5 0v-6.75Zm3-.75a.75.75 0 0 1 .75.75v6.75a.75.75 0 0 1-1.5 0v-6.75a.75.75 0 0 1 .75-.75ZM9 12.75a.75.75 0 0 0-1.5 0v6.75a.75.75 0 0 0 1.5 0v-6.75Z"
+                    clip-rule="evenodd"
+                  />
+                  <path d="M12 7.875a1.125 1.125 0 1 0 0-2.25 1.125 1.125 0 0 0 0 2.25Z" />
+                </svg>
+                <h3 class="font-bold">Akad Nikah</h3>
+              </div>
+              <div class="flex flex-row gap-6 justify-center items-center">
+                <div class="desc flex flex-col justify-center items-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                    <path
+                      d="M12 11.993a.75.75 0 0 0-.75.75v.006c0 .414.336.75.75.75h.006a.75.75 0 0 0 .75-.75v-.006a.75.75 0 0 0-.75-.75H12ZM12 16.494a.75.75 0 0 0-.75.75v.005c0 .414.335.75.75.75h.005a.75.75 0 0 0 .75-.75v-.005a.75.75 0 0 0-.75-.75H12ZM8.999 17.244a.75.75 0 0 1 .75-.75h.006a.75.75 0 0 1 .75.75v.006a.75.75 0 0 1-.75.75h-.006a.75.75 0 0 1-.75-.75v-.006ZM7.499 16.494a.75.75 0 0 0-.75.75v.005c0 .414.336.75.75.75h.005a.75.75 0 0 0 .75-.75v-.005a.75.75 0 0 0-.75-.75H7.5ZM13.499 14.997a.75.75 0 0 1 .75-.75h.006a.75.75 0 0 1 .75.75v.005a.75.75 0 0 1-.75.75h-.006a.75.75 0 0 1-.75-.75v-.005ZM14.25 16.494a.75.75 0 0 0-.75.75v.006c0 .414.335.75.75.75h.005a.75.75 0 0 0 .75-.75v-.006a.75.75 0 0 0-.75-.75h-.005ZM15.75 14.995a.75.75 0 0 1 .75-.75h.005a.75.75 0 0 1 .75.75v.006a.75.75 0 0 1-.75.75H16.5a.75.75 0 0 1-.75-.75v-.006ZM13.498 12.743a.75.75 0 0 1 .75-.75h2.25a.75.75 0 1 1 0 1.5h-2.25a.75.75 0 0 1-.75-.75ZM6.748 14.993a.75.75 0 0 1 .75-.75h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1-.75-.75Z"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      d="M18 2.993a.75.75 0 0 0-1.5 0v1.5h-9V2.994a.75.75 0 1 0-1.5 0v1.497h-.752a3 3 0 0 0-3 3v11.252a3 3 0 0 0 3 3h13.5a3 3 0 0 0 3-3V7.492a3 3 0 0 0-3-3H18V2.993ZM3.748 18.743v-7.5a1.5 1.5 0 0 1 1.5-1.5h13.5a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5h-13.5a1.5 1.5 0 0 1-1.5-1.5Z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                  <p>Sabtu</p>
+                  <p>01 Juni 2026</p>
+                </div>
+                <div class="desc flex flex-col justify-center items-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                  </svg>
+                  <p>08.00 WIB</p>
+                  <p>Sampai Selesai</p>
+                </div>
+              </div>
+              <div class="address">
+                <strong>Masjid Istiqlal</strong>
+                <p>Jl. Taman Wijaya Kusuma, Ps. Baru, Kec. Sawah Besar, Kota Jakarta Pusat, DKI Jakarta</p>
+              </div>
+            </div>
+            <div class="event-card">
+              <div class="event-header flex flex-col justify-center items-center">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                  <path
+                    fill-rule="evenodd"
+                    d="M4.5 2.25a.75.75 0 0 0 0 1.5v16.5h-.75a.75.75 0 0 0 0 1.5h16.5a.75.75 0 0 0 0-1.5h-.75V3.75a.75.75 0 0 0 0-1.5h-15ZM9 6a.75.75 0 0 0 0 1.5h1.5a.75.75 0 0 0 0-1.5H9Zm-.75 3.75A.75.75 0 0 1 9 9h1.5a.75.75 0 0 1 0 1.5H9a.75.75 0 0 1-.75-.75ZM9 12a.75.75 0 0 0 0 1.5h1.5a.75.75 0 0 0 0-1.5H9Zm3.75-5.25A.75.75 0 0 1 13.5 6H15a.75.75 0 0 1 0 1.5h-1.5a.75.75 0 0 1-.75-.75ZM13.5 9a.75.75 0 0 0 0 1.5H15A.75.75 0 0 0 15 9h-1.5Zm-.75 3.75a.75.75 0 0 1 .75-.75H15a.75.75 0 0 1 0 1.5h-1.5a.75.75 0 0 1-.75-.75ZM9 19.5v-2.25a.75.75 0 0 1 .75-.75h4.5a.75.75 0 0 1 .75.75v2.25a.75.75 0 0 1-.75.75h-4.5A.75.75 0 0 1 9 19.5Z"
+                    clip-rule="evenodd"
+                  />
+                </svg>
+                <h3 class="font-bold">Resepsi</h3>
+              </div>
+              <div class="description flex flex-row gap-6 justify-center items-center">
+                <div class="desc border-y-3 flex flex-col justify-center items-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="size-6">
+                    <path
+                      d="M12 11.993a.75.75 0 0 0-.75.75v.006c0 .414.336.75.75.75h.006a.75.75 0 0 0 .75-.75v-.006a.75.75 0 0 0-.75-.75H12ZM12 16.494a.75.75 0 0 0-.75.75v.005c0 .414.335.75.75.75h.005a.75.75 0 0 0 .75-.75v-.005a.75.75 0 0 0-.75-.75H12ZM8.999 17.244a.75.75 0 0 1 .75-.75h.006a.75.75 0 0 1 .75.75v.006a.75.75 0 0 1-.75.75h-.006a.75.75 0 0 1-.75-.75v-.006ZM7.499 16.494a.75.75 0 0 0-.75.75v.005c0 .414.336.75.75.75h.005a.75.75 0 0 0 .75-.75v-.005a.75.75 0 0 0-.75-.75H7.5ZM13.499 14.997a.75.75 0 0 1 .75-.75h.006a.75.75 0 0 1 .75.75v.005a.75.75 0 0 1-.75.75h-.006a.75.75 0 0 1-.75-.75v-.005ZM14.25 16.494a.75.75 0 0 0-.75.75v.006c0 .414.335.75.75.75h.005a.75.75 0 0 0 .75-.75v-.006a.75.75 0 0 0-.75-.75h-.005ZM15.75 14.995a.75.75 0 0 1 .75-.75h.005a.75.75 0 0 1 .75.75v.006a.75.75 0 0 1-.75.75H16.5a.75.75 0 0 1-.75-.75v-.006ZM13.498 12.743a.75.75 0 0 1 .75-.75h2.25a.75.75 0 1 1 0 1.5h-2.25a.75.75 0 0 1-.75-.75ZM6.748 14.993a.75.75 0 0 1 .75-.75h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1-.75-.75Z"
+                    />
+                    <path
+                      fill-rule="evenodd"
+                      d="M18 2.993a.75.75 0 0 0-1.5 0v1.5h-9V2.994a.75.75 0 1 0-1.5 0v1.497h-.752a3 3 0 0 0-3 3v11.252a3 3 0 0 0 3 3h13.5a3 3 0 0 0 3-3V7.492a3 3 0 0 0-3-3H18V2.993ZM3.748 18.743v-7.5a1.5 1.5 0 0 1 1.5-1.5h13.5a1.5 1.5 0 0 1 1.5 1.5v7.5a1.5 1.5 0 0 1-1.5 1.5h-13.5a1.5 1.5 0 0 1-1.5-1.5Z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                  <p>Sabtu</p>
+                  <p>01 Juni 2026</p>
+                </div>
+                <div class="desc border-y-3 flex flex-col justify-center items-center">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                  </svg>
+                  <p>10.00 WIB</p>
+                  <p>Sampai Selesai</p>
+                </div>
+              </div>
+              <div class="address">
+                <strong>Mercure Gatsu Hotel</strong>
+                <p>Jl. Gatot Subroto, Kuningan Barat, Kec. Mampang, Kota. Jakarta Selatan, DKI Jakarta</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Location -->
+      <section class="maps">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7933.407902922396!2d106.83113!3d-6.170381!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f5ce68b5e01d%3A0xcafaf042d5840c6c!2sIstiqlal%20Mosque!5e0!3m2!1sen!2sid!4v1765054344981!5m2!1sen!2sid"
+          width="650"
+          height="450"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </section>
+
+      <!-- Wishes -->
+      <section class="whises" id="whisesPage">
+        <div class="containerWishes">
+          <h2 class="text-center">Tiada Yang Dapat Kami Ungkapkan Selain Rasa Terimakasih Dari Hati Yang Tulus, Apabila Bapak/Ibu/Saudara/i Berkenan Hadir Untuk Memberikan Doa Restu Kepada Kami.</h2>
+          <form id="wishesForm" class="wishes-form">
+            <input type="text" id="nama" placeholder="Nama" required />
+            <textarea id="pesan" placeholder="Tulis ucapan dan doa Anda di sini..." required></textarea>
+            <!-- <select id="kehadiran" required>
+              <option value="" disabled selected>Konfirmasi Kehadiran</option>
+              <option value="Hadir">Hadir</option>
+              <option value="Tidak Hadir">Tidak Hadir</option>
+            </select> -->
+            <button type="submit" class="submitWishBtn">Kirim Ucapan</button>
+            <div class="wishes-list" id="wishesDisplayArea"></div>
+            <div id="pagination" style="display: flex; justify-content: center; gap: 10px; margin-top: 20px"></div>
+          </form>
+
+          <p class="text-center">
+            Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kami. Atas kehadiran dan doa restu yang diberikan, kami ucapkan terima kasih.
+          </p>
+          <h1 class="text-center font-bold">Fulan & Fulanah</h1>
+        </div>
+      </section>
+
+      <!-- Amplop Digital -->
+      <section>
+        <div class="card-container bg-pink-100">
+          <h1 class="text-center">Amplop Digital</h1>
+          <h2>Terimakasih telah melakukan konfirmasi kehadiran. Doa Bapak/Ibu/Saudara/i sudah merupakan hadiah terbaik bagi kami. Namun, jika memberi adalah bentuk tanda kasih anda, fitur ini dapat memberikan anda kemudahan.</h2>
+          <div class="card flex flex-row">
+            <div class="digital-envelope">
+              <div class="flex justify-end">
+                <img src="./assets/img/Bank_Mandiri_logo_2016.svg" class="w-24 h-auto" />
+              </div>
+              <p>Nomor Rekening</p>
+              <h2 id="nomor-rekening" style="font-weight: bold; display: flex; font-size: clamp(1rem, 5vw, 2rem)">
+                0123 456 789
+                <button onclick="copyText()" style="background: none; border: none; cursor: pointer; padding: 0; margin-left: 8px; display: flex; align-items: center">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width: 1em; height: 1em; min-width: 16px; min-height: 16px">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z"
+                    />
+                  </svg>
+                </button>
+              </h2>
+              <p>Atas Nama</p>
+              <p class="font-bold">Liam Gallagher</p>
+            </div>
+            <div class="digital-envelope">
+              <div class="flex justify-end">
+                <img src="./assets/img/Bank_Mandiri_logo_2016.svg" class="h-auto w-24" />
+              </div>
+              <p>Nomor Rekening</p>
+              <h2 id="nomor-rekening" style="font-weight: bold; display: flex; font-size: clamp(1rem, 5vw, 2rem)">
+                0123 456 789
+                <button onclick="copyText()" style="background: none; border: none; cursor: pointer; padding: 0; margin-left: 8px; display: flex; align-items: center">
+                  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width: 1em; height: 1em; min-width: 16px; min-height: 16px">
+                    <path
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 0 0 2.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 0 0-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25ZM6.75 12h.008v.008H6.75V12Zm0 3h.008v.008H6.75V15Zm0 3h.008v.008H6.75V18Z"
+                    />
+                  </svg>
+                </button>
+              </h2>
+              <p>Atas Nama</p>
+              <p class="font-bold">Alpha Gallagher</p>
+            </div>
+          </div>
+          <h1 class="text-center">Fulan & Fulanah</h1>
+        </div>
+      </section>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/countdown.js"></script>
+    <script src="js/rsvp.js"></script>
+  </body>
+</html>

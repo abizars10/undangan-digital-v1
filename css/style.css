@@ -1,0 +1,704 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Sacramento&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  background-color: #403e3fff;
+}
+
+/* Opening Section */
+.opening {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.opening::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../assets/img/bg-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.3;
+  z-index: -1;
+}
+.opening .container h1 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+.opening .container p {
+  font-size: 1.5rem;
+  color: #fff;
+}
+.opening .container p strong {
+  font-family: "Sacramento", cursive;
+  font-size: 5rem;
+  color: #fff;
+}
+.opening .container .date {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #fff;
+}
+.opening .container #guestName {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+}
+.opening .container .text {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #fff;
+}
+.openInvitationBtn {
+  margin-top: 2rem;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #d6336c;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid #d6336c;
+  border-radius: 8px;
+}
+.openInvitationBtn:hover {
+  background-color: #b52a58;
+}
+
+/* Navbar Section */
+.navbar a {
+  color: #403e3fff;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+.navbar a:hover {
+  color: #d9ae84;
+}
+
+/* Home Section */
+.home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  position: relative;
+  overflow: hidden;
+}
+.home::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../assets/img/bg-home.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  opacity: 0.3;
+  z-index: -1;
+}
+.home p {
+  color: #d8d8d8ff;
+  margin: 0.5rem 0;
+  text-shadow: 2px 2px 2px #000;
+}
+.home p strong {
+  font-family: "Sacramento", cursive;
+  font-size: 4rem;
+}
+.home .date {
+  font-size: 1.5rem;
+}
+.hidden {
+  display: none;
+}
+
+/* Couple Section */
+.couple {
+  margin-top: 0.5rem;
+  padding: 4rem 1rem; /* Tambah padding atas/bawah */
+  background-color: #fff9f5;
+  min-height: 100vh; /* Sesuaikan dengan kebutuhan */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.couple h2 {
+  font-family: "Sacramento", cursive;
+  margin-bottom: 1rem;
+  font-size: 3rem;
+  color: #403e3fff;
+}
+/* Wadah Dua Kartu */
+.couple-profiles {
+  margin: 2rem auto 0;
+  display: flex;
+  flex-wrap: wrap; /* Penting untuk responsif */
+  justify-content: center;
+  gap: 3rem; /* Jarak antara kedua kartu */
+  width: 100%;
+  max-width: 100%;
+}
+/* Styling Setiap Kartu Profil */
+.profile-card {
+  max-width: 500px; /* Lebar maksimal setiap kartu */
+  width: 100%;
+  padding: 3rem;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+  border-top: 0.4rem solid #d9ae84;
+  border-bottom: 0.4rem solid #d9ae84;
+}
+/* Gambar Profil */
+.profile-card img {
+  margin: 0 auto; /* Pusatkan gambar */
+  display: block;
+  width: 240px; /* Ukuran gambar */
+  height: 240px;
+  object-fit: cover;
+  border-radius: 50%; /* Membuat gambar bulat */
+  border: 4px solid #d9ae84; /* Border/bingkai warna pink */
+  margin-bottom: 1.5rem;
+}
+/* Nama */
+.profile-card h3 {
+  margin-top: 0.5rem;
+  font-family: "Sacramento", cursive; /* Gunakan font kaligrafi jika ada */
+  font-size: 4rem;
+  color: #d9ae84;
+}
+/* Keterangan Orang Tua */
+.profile-card p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Gallery Section */
+.gallery {
+  font-family: "Sacramento", sans-serif;
+  margin-top: 0.5rem;
+  padding: 4rem 1rem;
+  background-color: #fff9f5;
+  min-height: 100vh; /* Sesuaikan dengan kebutuhan */
+}
+.gallery .container {
+  padding: 2rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+.gallery h2 {
+  margin-bottom: 2rem;
+  font-size: 3rem;
+  color: #403e3fff;
+}
+
+/* Mengatur Grid */
+.gallery-grid {
+  display: grid;
+  /* Membuat kolom responsif: minimal 150px, mengisi sebanyak mungkin */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  /* gap: 10px; Jarak antar gambar */
+}
+.gallery-item {
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%; /* Agar mengisi penuh item grid */
+  object-fit: cover; /* Penting agar gambar tidak terdistorsi */
+  transition: transform 0.3s ease;
+}
+.gallery-item img:hover {
+  transform: scale(1.05); /* Efek zoom saat hover */
+}
+
+/* Parallax Section */
+.content {
+  margin: 0 3rem;
+  /* height: 400px; Beri tinggi agar bisa di-scroll */
+  padding: 50px;
+  font-size: 20px;
+  text-align: center;
+  border: 10px double #ccc;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+h2 {
+  margin-bottom: 1rem;
+}
+/* Gaya Bagian Paralaks */
+.parallax-section {
+  margin-top: 0.5rem;
+  /* Tinggi bagian paralaks */
+  min-height: 500px;
+  /* 1. Atur gambar latar belakang */
+  background-image: url("../assets/img/image.jpg");
+  /* 2. Sesuaikan ukuran dan posisi */
+  background-size: cover;
+  background-position: center;
+  /* 3. KUNCI PARALAKS */
+  background-attachment: fixed;
+  /* Atur teks di tengah */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2em;
+  text-shadow: 2px 2px 4px #f4f4f4;
+}
+
+/* Event Section */
+.event {
+  margin-top: 0.5rem;
+  padding: rem 1rem;
+  background-color: #fff9f5;
+  min-height: 100vh; /* Sesuaikan dengan kebutuhan */
+  text-align: center;
+}
+.event h2 {
+  font-family: "Sacramento", cursive;
+  font-size: 3rem;
+  color: #403e3fff;
+}
+.text {
+  color: #d9ae84;
+}
+.event .event-details {
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  color: #555;
+}
+/* Countdown Section */
+.countdown-section {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+/* Container Timer */
+.countdown-timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* Jarak antar blok waktu */
+}
+.time-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #d9ae84; /* Warna latar belakang blok */
+  padding: 15px 40px;
+  border-radius: 50px;
+  min-width: 65px; /* Lebar minimum agar angka terlihat rapi */
+}
+.time-block span {
+  font-size: 2.5rem; /* Angka besar */
+  line-height: 1.2;
+}
+.time-block small {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  margin-top: 5px;
+}
+.separator {
+  font-size: 2.5rem;
+  color: #403e3fff;
+  font-weight: bold;
+}
+
+/* Event Section */
+.event-details {
+  margin: 2rem auto 15rem;
+  display: flex;
+  flex-wrap: wrap; /* Penting untuk responsif */
+  justify-content: center;
+  gap: 3rem; /* Jarak antara kedua kartu */
+  width: 100%;
+  max-width: 100%;
+}
+/* Styling Setiap Kartu Profil */
+.event-card {
+  max-width: 520px; /* Lebar maksimal setiap kartu */
+  width: 100%;
+  padding: 3rem;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+  border-top: 0.4rem solid #d9ae84;
+  border-bottom: 0.4rem solid #d9ae84;
+  gap: 0.5rem;
+  display: flex;
+  flex-direction: column;
+}
+.event-card h3 {
+  font-family: "Sacramento", cursive; /* Gunakan font kaligrafi jika ada */
+  font-size: 3rem;
+  color: #d9ae84;
+}
+.desc {
+  max-width: 100%;
+  padding: 1rem;
+  border-style: solid;
+  border-color: #d9ae84;
+  border-block-width: 3px;
+}
+svg {
+  width: 50px;
+  height: 50px;
+  color: #d9ae84;
+  justify-content: center;
+}
+.address {
+  margin-top: 1rem;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* Maps Section */
+.maps {
+  margin-top: -17rem;
+  margin-bottom: 5rem;
+}
+.maps > iframe {
+  margin: 4rem auto 0;
+  border: 8px solid #d9ae84;
+  border-radius: 8px;
+}
+
+/*Wishes */
+.containerWishes {
+  margin: 0 1rem 5rem;
+  padding: 2rem;
+  border-radius: 15px;
+}
+.containerWishes > h2 {
+  max-width: 600px;
+  margin: 0 auto 1rem;
+  font-size: 1.2rem;
+  color: #fff;
+  margin-bottom: 2rem;
+}
+.containerWishes > p {
+  margin: 1rem auto 2rem;
+  padding: 0 0.5rem;
+  font-size: 1.1rem;
+  color: #fff;
+  margin-bottom: 2rem;
+}
+.containerWishes > h1 {
+  font-family: "Sacramento", cursive;
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 3rem;
+  color: #fff;
+}
+.wishes-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 100%;
+  margin: 0 auto;
+  border: 8px solid #d9ae84;
+  border-radius: 8px;
+  padding: 0.5rem;
+  background-color: #fff9f5;
+}
+.wishes-form input,
+.wishes-form textarea {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.wishes-form select {
+  width: 100%;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+.wishes-form button {
+  padding: 0.75rem;
+  font-size: 1rem;
+  color: #fff;
+  background-color: #d9ae84;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid #d9ae84;
+  border-radius: 8px;
+}
+.wishes-form button:hover {
+  background-color: #d79a5dff;
+}
+
+/* Amplop Digital */
+.card-container {
+  margin-top: 2rem;
+  padding: 1rem;
+  padding-bottom: 5rem;
+}
+.card {
+  margin: 2rem auto;
+  flex-wrap: wrap;
+}
+.card-container > h1 {
+  font-family: "Sacramento", cursive;
+  font-size: 5rem;
+  color: #d9ae84;
+  margin-bottom: 1rem;
+}
+.card-container > h2 {
+  margin: 0 auto 2rem;
+  padding: 0 0.5rem;
+  font-size: 1.3rem;
+  color: #403e3fff;
+  text-align: center;
+}
+.digital-envelope {
+  margin: 1rem;
+  height: 300px;
+  width: 500px;
+  padding: 2rem;
+  background-color: #fff9f5;
+  border-radius: 15px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
+}
+.digital-envelope img {
+  width: 100px;
+  height: auto;
+  margin-bottom: 1rem;
+  text-align: end;
+}
+.digital-envelope h2 {
+  font-size: 3rem;
+  color: #403e3fff;
+  margin-bottom: 1rem;
+}
+.item-header {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Jarak antara nama dan waktu */
+}
+.item-waktu {
+  display: inline-flex;
+  align-items: center;
+  color: #999;
+  font-weight: normal;
+  white-space: nowrap;
+}
+
+/* Audio */
+@layer utilities {
+  .animate-spin-slow {
+    animation: spin 3s linear infinite;
+  }
+}
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Penyesuaian untuk layar yang lebih besar */
+@media (min-width: 768px) {
+  .couple-profiles {
+    margin: 2rem auto;
+    display: flex;
+    gap: 2rem; /* Kurangi jarak antar kartu */
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr); /* Tiga kolom pada desktop */
+  }
+  .heading-event {
+    margin-top: 3rem;
+  }
+  .event-details {
+    margin: 2rem auto 15rem;
+    display: flex;
+    gap: 2rem; /* Kurangi jarak antar kartu */
+  }
+  .countdown-timer {
+    gap: 1rem;
+  }
+  .countdown-section {
+    padding: 2rem 4rem;
+  }
+  .time-block {
+    padding: 15px 40px;
+    min-width: 65px;
+  }
+  .time-block span,
+  .separator {
+    font-size: 2.5rem;
+  }
+  .time-block small {
+    font-size: 1.3rem;
+  }
+  .maps > iframe {
+    margin: 5rem auto 0;
+  }
+  .card {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 767px) {
+  .opening .container p strong {
+    font-size: 3rem;
+  }
+  .opening .container h1 {
+    font-size: 1.5rem;
+  }
+  .opening .container p {
+    font-size: 1rem;
+  }
+  .opening .container #guestName {
+    font-size: 1.2rem;
+  }
+  .opening .container .text {
+    font-size: 1rem;
+  }
+  .opening .container .date {
+    font-size: 1rem;
+  }
+  .digital-envelope {
+    width: 100%;
+    height: auto;
+  }
+  .navbar {
+    display: none;
+  }
+  .content > h2 {
+    font-size: 0.5rem;
+  }
+  .content > h1 {
+    font-size: 1rem;
+  }
+  .couple-profiles {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr); /* Satu kolom pada mobile */
+    gap: 10px;
+  }
+  .event {
+    padding: 2rem 1rem;
+  }
+  .heading-event > h2 {
+    font-size: 2rem;
+  }
+  .countdown-timer {
+    gap: 0.5rem;
+  }
+  .time-block {
+    padding: 10px 20px;
+    min-width: 50px;
+  }
+  .time-block span,
+  .separator {
+    font-size: 1rem;
+  }
+  .event-details {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .countdown-section {
+    padding: 1rem;
+  }
+  .event-card {
+    padding: 2rem;
+  }
+  .event-card h3 {
+    font-size: 2rem;
+  }
+  .event-card .desc {
+    font-size: 1rem;
+  }
+  .address {
+    font-size: 1rem;
+  }
+  .maps > iframe {
+    width: 100%;
+    height: 300px;
+  }
+  .containerWishes {
+    margin: 0 0.5rem 5rem;
+    padding: 1rem;
+  }
+  .containerWishes > h2 {
+    font-size: 0.9rem;
+  }
+  .wishes-form {
+    padding: 0.5rem;
+  }
+  .wishes-form input,
+  .wishes-form textarea,
+  .wishes-form select {
+    font-size: 0.9rem;
+  }
+  .containerWishes > p {
+    font-size: 0.7rem;
+  }
+  .containerWishes > h1 {
+    font-size: 2rem;
+  }
+  .item-header {
+    justify-content: space-between;
+    width: 100%;
+  }
+  .wishes-form button {
+    font-size: 0.9rem;
+  }
+  .card-container {
+    padding-bottom: 2rem;
+  }
+  .card-container > h1 {
+    font-size: 3rem;
+  }
+  .card-container > h2 {
+    font-size: 0.8rem;
+  }
+  .card {
+    width: 100%;
+  }
+  .digital-envelope {
+    width: 100%;
+    height: auto;
+    padding: 1rem;
+  }
+  .digital-envelope h2 {
+    font-size: 1.5rem;
+  }
+  .digital-envelope img {
+    width: 80px;
+  }
+}
